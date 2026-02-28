@@ -1,0 +1,20 @@
+{
+  "company_1": {
+    "company_name": "AHNLAB BLOCKCHAIN COMPANY",
+    "position": "Frontend-developer",
+    "tech_stack": "Next.js, TailwindCSS, Jira, Slack, MKDocs",
+    "period": "2024.09 - 2025.03"
+  },
+  "company_2": {
+    "company_name": "ITSOLUTION",
+    "position": "Frontend-developer",
+    "tech_stack": "Angular13, React, Next.js, SCSS, styled-component, SQL, Teams",
+    "period": "2023.01 - 2024.09"
+  },
+  "company_3": {
+    "company_name": "INTEGRATION",
+    "position": "Frontend-developer Intern",
+    "tech_stack": "Vue2, storybook, ",
+    "period": "2022.09 - 2022.10"
+  }
+}
